@@ -1,0 +1,16 @@
+# 가격 매경 Wiki
+
+가격 매경의 기획, 서비스 정책, 아키텍처와 구현 결정을 기록한다.
+
+## 문서
+
+- [01. 프로젝트 개요와 초기 아키텍처](01-project-overview)
+
+## 관련 링크
+
+- [GitHub Projects 작업 목록](https://github.com/users/ysiksik/projects/4/views/10)
+- [블로그 원문: 가격 매경 프로젝트를 시작하며](https://ysiksik.github.io/price-maegyeong/2026-09-15-price-maegyeong-project-overview/)
+
+## 문서 운영
+
+초기 기획은 프로젝트 개요 문서에서 확인하고, 상세 정책과 설계가 확정되면 별도 문서로 추가한다. 기술 선택의 변경 이유와 대안은 ADR로 기록하고 관련 작업과 연결한다.
