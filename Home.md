@@ -9,6 +9,8 @@
 - [03. 일반 경매·거래 정책](https://github.com/ysiksik/price-maegyeong-docs/wiki/03-Auction-and-Trade-Policy)
 - [04. 로컬 개발을 위한 서비스 경계와 데이터 소유권](https://github.com/ysiksik/price-maegyeong-docs/wiki/04-Service-Boundaries-and-Data-Ownership)
 - [05. 경매 핵심 ERD와 트랜잭션 설계](https://github.com/ysiksik/price-maegyeong-docs/wiki/05-Auction-Core-ERD-and-Transactions)
+- [06. 거래 완료·취소, 후기·신고·제재 모델](https://github.com/ysiksik/price-maegyeong-docs/wiki/06-Trade-Review-Report-and-Sanction-Model)
+- [07. Marketplace 초기 DDL](https://github.com/ysiksik/price-maegyeong-docs/wiki/07-Marketplace-Initial-DDL)
 
 ## 관련 링크
 
