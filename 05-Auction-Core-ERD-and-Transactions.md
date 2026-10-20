@@ -4,6 +4,7 @@
 - 상태: 출품 → 입찰 → 낙찰 → 거래 생성 구간의 1차 설계안
 - 선행 문서: [경매·거래 정책](03-Auction-and-Trade-Policy), [서비스 경계와 데이터 소유권](04-Service-Boundaries-and-Data-Ownership)
 - 검증 범위: 문서와 정책의 정합성 검토. DDL 적용·애플리케이션 구현·실제 MySQL 동시성 테스트는 미실행
+- 후속 문서: [거래·후기·신고·제재 모델](06-Trade-Review-Report-and-Sanction-Model), [Marketplace 초기 DDL](07-Marketplace-Initial-DDL). 아래 내용은 핵심 흐름을 먼저 정리한 1차 기록으로 보존한다.
 
 ## 1. 이번 설계의 범위
 
