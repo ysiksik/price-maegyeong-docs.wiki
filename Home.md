@@ -12,6 +12,8 @@
 - [06. 거래 완료·취소, 후기·신고·제재 모델](https://github.com/ysiksik/price-maegyeong-docs/wiki/06-Trade-Review-Report-and-Sanction-Model)
 - [07. Marketplace 초기 DDL](https://github.com/ysiksik/price-maegyeong-docs/wiki/07-Marketplace-Initial-DDL)
 
+- [08. 소셜 가입·전화번호 인증·계정 연동 정책](https://github.com/ysiksik/price-maegyeong-docs/wiki/08-Social-Signup-Phone-Verification-and-Account-Linking)
+
 ## 관련 링크
 
 - [GitHub Projects 작업 목록](https://github.com/users/ysiksik/projects/4/views/10)
