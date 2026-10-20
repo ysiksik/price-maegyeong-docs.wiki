@@ -7,6 +7,7 @@
 - [01. 프로젝트 개요와 초기 아키텍처](https://github.com/ysiksik/price-maegyeong-docs/wiki/01%E2%80%90project%E2%80%90overview)
 - [02. MVP 범위](https://github.com/ysiksik/price-maegyeong-docs/wiki/02-MVP-Scope)
 - [03. 일반 경매·거래 정책](https://github.com/ysiksik/price-maegyeong-docs/wiki/03-Auction-and-Trade-Policy)
+- [04. 로컬 개발을 위한 서비스 경계와 데이터 소유권](https://github.com/ysiksik/price-maegyeong-docs/wiki/04-Service-Boundaries-and-Data-Ownership)
 
 ## 관련 링크
 
